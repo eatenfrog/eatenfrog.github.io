@@ -6,7 +6,7 @@ A static site published with GitHub Pages. No framework: plain HTML and CSS.
 
 - `index.html`: the studio home page
 - `games/`: the list of games, each with its game page, privacy policy and stores
-- `fruit-rain/`, `dr-math/`: each game's page and its privacy policy
+- `fruit-rain/`, `dr-math/`, `birds-on-tv/`: each game's page and its privacy policy
 - `assets/games/`: game logos shown on the games list and the game pages
 - `assets/logo.svg`: the frog and the "EATEN FROG" wordmark
 - `assets/favicon.svg`: the tab icon
